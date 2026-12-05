@@ -1,4 +1,3 @@
-
 les-ateliers-enfants-chez-vous/peinture
 les-ateliers-enfants-chez-vous/nature-et-decors-en-bois
 les-ateliers-enfants-chez-vous/bijoux-et-accessoires
@@ -6,6 +5,7 @@ les-ateliers-enfants-chez-vous/carnets-creatifs-et-secrets
 animations-adultes/peinture-aquarelle
 animations-adultes/art-journal-objets-deco
 animations-adultes/bijoux-fantaisie-resine-uv
+animations-adultes/evenements-evjf
 collectivites-institutions
 bon-cadeau
 contact

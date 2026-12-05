@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <!-- Accueil -->
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- Ateliers Enfants -->
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/les-ateliers-enfants-chez-vous/peinture</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/les-ateliers-enfants-chez-vous/nature-et-decors-en-bois</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/les-ateliers-enfants-chez-vous/bijoux-et-accessoires</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/les-ateliers-enfants-chez-vous/carnets-creatifs-et-secrets</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Animations Adultes -->
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/animations-adultes/peinture-aquarelle</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/animations-adultes/art-journal-objets-deco</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/animations-adultes/bijoux-fantaisie-resine-uv</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/animations-adultes/evenements-evjf</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Pages transverses -->
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/collectivites-institutions</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/bon-cadeau</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/contact</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.6</priority>
+    </url>
+</urlset>
