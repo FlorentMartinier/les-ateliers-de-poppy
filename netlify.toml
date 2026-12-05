@@ -4,3 +4,8 @@
 
 [build.environment]
   NETLIFY_SKIP_ANGULAR_RUNTIME = "true"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
