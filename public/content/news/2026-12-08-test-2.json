@@ -1,0 +1,7 @@
+{
+  "title": "test 2",
+  "date": "2026-12-09",
+  "image": "/assets/images/news/ex_actualite.jpg",
+  "description": "Une très longue description pour faire des tests.\n- Un premier tiret\n- Un dexième tirer\n- avec des caractères spéciaux !:;°é\"'ùë",
+  "active": true
+}
