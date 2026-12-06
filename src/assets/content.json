@@ -91,7 +91,8 @@
                         "• Peintures sur porcelaine <a href='https://www.etsy.com/fr/shop/Poppyporcelaines' target='_blank' rel='noopener'>cliquez ici</a>",
                         "<hr/>",
                         "🎁 <strong>Offre Parrainage :</strong> Un atelier daté grâce à vous = une remise de 10% sur votre prochain atelier !"
-                    ]
+                    ],
+                    "has_news_section_component": true
                 },
                 {
                     "title": "Ce que les participants en pensent :",

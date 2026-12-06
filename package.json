@@ -7,7 +7,8 @@
     "build": "ng build && node -e \"js=require('fs'); if(js.existsSync('dist/poppy-in-the-sky/server')){js.rmSync('dist/poppy-in-the-sky/server', {recursive:true});}\"",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:poppy-in-the-sky": "node dist/poppy-in-the-sky/server/server.mjs"
+    "serve:ssr:poppy-in-the-sky": "node dist/poppy-in-the-sky/server/server.mjs",
+    "prebuild": "node scripts/build-news.mjs"
   },
   "private": true,
   "dependencies": {

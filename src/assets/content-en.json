@@ -91,7 +91,8 @@
                         "• Porcelain paintings <a href='https://www.etsy.com/fr/shop/Poppyporcelaines' target='_blank' rel='noopener'>click here</a>",
                         "<hr/>",
                         "🎁 <strong>Referral Program:</strong> A booked workshop thanks to you = a 10% discount on your next workshop!"
-                    ]
+                    ],
+                    "has_news_section_component": true
                 },
                 {
                     "title": "What participants think about it:",

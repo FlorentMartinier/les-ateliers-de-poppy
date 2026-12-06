@@ -35,6 +35,7 @@ export interface InfoBlock {
     side_images: string[] | null;
     videos?: VideoConfig[];
     googleReviewsUrl?: string;
+    has_news_section_component?: boolean;
     has_price_calculation?: boolean;
 }
 

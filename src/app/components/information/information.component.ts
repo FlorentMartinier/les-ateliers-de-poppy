@@ -4,10 +4,11 @@ import { DomSanitizer, Meta, SafeResourceUrl, Title } from '@angular/platform-br
 import { InfoBlock, SafeVideoConfig, SharedConfig, SiteSection, WorkshopPriceItem } from '../../models/site.models';
 import { CarrouselComponent } from '../carrousel/carrousel.component';
 import { PriceCalculatorComponent } from '../price-calculator/price-calculator.component';
+import { NewsSectionComponent } from '../news-section/news-section.component';
 
 @Component({
   selector: 'app-information',
-  imports: [CommonModule, CarrouselComponent, PriceCalculatorComponent],
+  imports: [CommonModule, CarrouselComponent, PriceCalculatorComponent, NewsSectionComponent],
   templateUrl: './information.component.html'
 })
 export class InformationComponent implements OnInit, OnChanges {
