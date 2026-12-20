@@ -62,6 +62,26 @@
       </div>
       }
 
+      @if (info.links && info.links.length > 0) {
+      <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4">
+        @for (link of info.links; track link.url) {
+        <a [href]="link.url" target="_blank" rel="noopener noreferrer"
+          class="group flex items-center justify-between gap-3 rounded-xl border border-card-border bg-card-bg px-5 py-4 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-poppy/50 hover:shadow-md">
+          <div class="flex flex-col">
+            <span class="text-sm font-semibold text-text-main group-hover:text-poppy transition-colors">
+              {{ link.label }}
+            </span>
+          </div>
+          <span
+            class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-poppy/10 text-poppy transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+            aria-hidden="true">
+            ↗
+          </span>
+        </a>
+        }
+      </div>
+      }
+
       <!-- Bloc d'informations clés (Prix & Nb de personnes) -->
       @if (info.price || info.minimum_person_number) {
       <div
@@ -147,8 +167,6 @@
   }
 
   @if (info.has_news_section_component) {
-  <div class="mt-10 pt-8 border-t border-stone-200/60">
-    <app-news-section></app-news-section>
-  </div>
+  <app-news-section></app-news-section>
   }
 </div>

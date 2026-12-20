@@ -34,68 +34,60 @@
             ],
             "path": "",
             "banner_image": "assets/banners/bienvenue.jpg",
-            "seoTitle": "Kids & Adults Creative Workshops at Home | Poppy in the Sky",
-            "seoDescription": "Discover Valérie's world and her mobile creative workshops at home. Customized arts, crafts, and cooking activities for children and adults in Hérault and Gard.",
-            "courseDescription": "Mobile arts, crafts, and creative leisure workshops at home for individuals, birthdays, bachelorette parties (EVJF), and professional organizations.",
+            "seoTitle": "Mobile Creative Workshops in Hérault & Gard | Poppy in the Sky",
+            "seoDescription": "Discover Valérie's world and her mobile creative workshops at your home. Tailor-made arts, crafts, and culinary activities for children and adults in Hérault (34) and Gard (30).",
+            "courseDescription": "Hosting mobile arts, crafts, and creative leisure workshops at home for individuals, birthdays, hen parties, and corporate events.",
             "informations": [
                 {
-                    "title": "At-home creative workshops in Montpellier and surrounding areas.",
+                    "title": "Creative workshops at home in Montpellier and surrounding areas.",
                     "videos": [
                         {
-                            "title": "Poppy In The Sky Presentation",
+                            "title": "Introduction to Poppy In The Sky",
                             "url": "https://www.youtube.com/embed/4_2f43nJocQ?si=QaWeNGQeas5dTfCc"
                         }
                     ],
                     "description": [
-                        "Kids • Adults • Birthdays • Bachelorette Parties • Corporate Events",
-                        "Valérie comes directly to your location with all the materials to provide a warm, friendly, and personalized artistic workshop."
+                        "Children • Adults • Birthdays • Hen Parties • Corporate Events",
+                        "Valérie comes to your home with all the necessary materials to offer you a friendly and personalized artistic workshop."
                     ]
                 },
                 {
-                    "title": "How to book your workshop?",
+                    "title": "Practical Information",
                     "description": [
-                        "Each session lasts between 1.5 and 2 hours (indoors, or in the garden during summer) with a table and a chair for each participant.",
-                        "<tr><strong>Participants:</strong> Minimum of 5 for children, 4 for adults (maximum 10 people). From 5 years old and up.</tr>",
-                        "<tr><strong>Availability:</strong> From Monday to Sunday, all year round.</tr>",
-                        "<tr><strong>Travel Fees:</strong> Flat rate of €15 from Monday to Saturday / €20 on Sundays and public holidays (beyond 30km, upon request).</tr>",
-                        "<tr><strong>Booking:</strong> A 30% deposit is required (via bank transfer or Paypal).</tr>",
-                        "<tr><strong>Important:</strong> A guaranteed parking space nearby is necessary to unload the equipment.</tr>"
+                        "Each session lasts between 1.5 and 2 hours (indoors or in the garden during summer) with a table and a chair for each participant.",
+                        "<tr><strong>Participants:</strong> Minimum 5 for children, 4 for adults (maximum 10 people). Ages 5 and up.</tr>",
+                        "<tr><strong>Availability:</strong> Monday to Sunday, all year round.</tr>",
+                        "<tr><strong>Service area:</strong> Occitanie region.</tr>",
+                        "<tr><strong>Travel fees:</strong> Easily calculate your rate with our <a href='https://poppyinthesky-lesateliers.fr/contact' target='_blank' rel='noopener'>calculator</a>.</tr>",
+                        "<tr><strong>Important:</strong> A guaranteed parking spot nearby is required to unload the equipment.</tr>"
                     ]
                 },
                 {
-                    "title": "Travel Zones",
-                    "side_images": [
-                        "assets/images/presentation_image_map.png"
-                    ],
-                    "description": [
-                        "I mainly travel within <strong>Montpellier and its metropolitan area</strong> (Castelnau, Fabrègues, Lattes, St-Jean-de-Védas, Lunel, Mauguio, etc.).",
-                        "I also offer workshops on specific dates around <strong>Le Cailar (30)</strong> and <strong>Castres (81)</strong>.",
-                        "Your town is not on the list? Contact me to get a customized quote!"
-                    ]
-                },
-                {
-                    "title": "Why take a creative break?",
-                    "description": [
-                        "Creating while having fun is excellent for morale and helps soothe daily stress. It is also a wonderful tool for personal development:",
-                        "<tr><strong>Identity & Expression:</strong> Allows you to express emotions, ideas, and assert your originality.</tr>",
-                        "<tr><strong>Self-esteem:</strong> Empowers both children and adults through the pride of making an object with their own hands.</tr>",
-                        "<tr><strong>Focus & Mindfulness:</strong> Develops concentration, patience, and offers a true moment of disconnection.</tr>"
-                    ]
-                },
-                {
-                    "title": "My Online Shops & News",
-                    "description": [
-                        "Apart from the workshops, I create and sell my own pieces. Discover my universe on my Etsy shops:",
-                        "• Creative supplies <a href='https://www.etsy.com/shop/poppybis' target='_blank' rel='noopener'>click here</a>",
-                        "• Fashion jewelry <a href='https://www.etsy.com/shop/poppyintheskyfrance' target='_blank' rel='noopener'>click here</a>",
-                        "• Porcelain paintings <a href='https://www.etsy.com/fr/shop/Poppyporcelaines' target='_blank' rel='noopener'>click here</a>",
-                        "<hr/>",
-                        "🎁 <strong>Referral Program:</strong> A booked workshop thanks to you = a 10% discount on your next workshop!"
-                    ],
+                    "title": "News",
                     "has_news_section_component": true
                 },
                 {
-                    "title": "What participants think about it:",
+                    "title": "My online shops",
+                    "description": [
+                        "Outside of workshops, I create and sell my own pieces. Discover my world on my Etsy shops:"
+                    ],
+                    "links": [
+                        {
+                            "label": "Craft supplies",
+                            "url": "https://www.etsy.com/shop/poppybis"
+                        },
+                        {
+                            "label": "Costume jewelry",
+                            "url": "https://www.etsy.com/shop/poppyintheskyfrance"
+                        },
+                        {
+                            "label": "Hand-painted porcelain",
+                            "url": "https://www.etsy.com/fr/shop/Poppyporcelaines"
+                        }
+                    ]
+                },
+                {
+                    "title": "What participants say:",
                     "googleReviewsUrl": "https://widgets.sociablekit.com/google-reviews/iframe/25687641"
                 }
             ]
@@ -716,10 +708,11 @@
                     "has_price_calculation": true,
                     "title": "Contact & Booking",
                     "description": [
-                        "Looking for a home workshop or an event animation?",
-                        "Calculate your price in a few clicks below and send me your booking request directly.",
-                        "For any specific request (trade shows, custom workshops, corporate events) or if you prefer to chat directly, contact me by email at <a href='mailto:poppyinthesky@free.fr'>poppyinthesky@free.fr</a>, via <a href='https://wa.me/33660753438?text=Hello,%20I%20would%20like%20to%20know%20more%20about'>WhatsApp</a> or at +33 6 60 75 34 38.",
-                        "See you soon!",
+                        "Looking for a workshop at home or for an event?",
+                        "Calculate your rate in just a few clicks below, and submit to send me your booking request directly.",
+                        "🎁 Referral Offer: A workshop booked thanks to you = 10% off your next workshop!",
+                        "For any specific request (trade shows, tailor-made events, corporate) or if you prefer to chat directly, contact me by email at <a href='mailto:poppyinthesky@free.fr'>poppyinthesky@free.fr</a>, via <a href='https://wa.me/33660753438?text=Hello,%20I%20would%20like%20to%20know%20more%20about'>WhatsApp</a>, or at +33 6 60 75 34 38.",
+                        "See you very soon!",
                         "Valérie"
                     ]
                 }

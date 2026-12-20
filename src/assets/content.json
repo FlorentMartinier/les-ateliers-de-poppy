@@ -57,42 +57,34 @@
                         "Chaque séance dure entre 1h30 et 2h (en intérieur ou au jardin en été) avec une table et une chaise pour chaque participant.",
                         "<tr><strong>Participants :</strong> Minimum 5 pour les enfants, 4 pour les adultes (maximum 10 personnes). Dès 5 ans.</tr>",
                         "<tr><strong>Disponibilités :</strong> Du lundi au dimanche, toute l'année.</tr>",
-                        "<tr><strong>Frais de déplacement :</strong> Forfait de 15€ du lundi au samedi / 20€ le dimanche et jours fériés (au-delà de 30km, sur devis).</tr>",
-                        "<tr><strong>Réservation :</strong> Un acompte de 30% est demandé (virement ou Paypal).</tr>",
+                        "<tr><strong>Zone de déplacement :</strong> Région Occitanie.</tr>",
+                        "<tr><strong>Frais de déplacement :</strong> Calculez très simplement votre tarif avec notre <a href='https://poppyinthesky-lesateliers.fr/contact' target='_blank' rel='noopener'>calculcateur</a>.</tr>",
                         "<tr><strong>Important :</strong> Une place de parking garantie à proximité immédiate est nécessaire pour le déchargement du matériel.</tr>"
                     ]
                 },
                 {
-                    "title": "Zones de déplacement",
-                    "side_images": [
-                        "assets/images/presentation_image_map.png"
-                    ],
-                    "description": [
-                        "Je me déplace principalement sur <strong>Montpellier et son agglomération</strong> (Castelnau, Fabrègues, Lattes, St-Jean-de-Védas, Lunel, Mauguio, etc.).",
-                        "Je propose également des ateliers à certaines dates précises autour de <strong>Le Cailar (30)</strong> et de <strong>Castres (81)</strong>.",
-                        "Votre commune n'est pas dans le secteur ? Contactez-moi pour obtenir un devis personnalisé !"
-                    ]
-                },
-                {
-                    "title": "Pourquoi s'accorder une pause créative ?",
-                    "description": [
-                        "Créer en s'amusant est excellent pour le moral et permet d'apaiser les tensions du quotidien. C'est aussi un formidable outil de développement :",
-                        "<tr><strong>Identité & Expression :</strong> Permet d'exprimer ses émotions, ses idées et d'affirmer son originalité.</tr>",
-                        "<tr><strong>Estime de soi :</strong> Valorise petits et grands à travers la fierté de réaliser un objet de ses propres mains.</tr>",
-                        "<tr><strong>Focus & Zénitude :</strong> Développe la concentration, la patience et offre un vrai moment de déconnexion.</tr>"
-                    ]
-                },
-                {
-                    "title": "Mes boutiques en ligne & Actualités",
-                    "description": [
-                        "En dehors des ateliers, je crée et vends mes propres pièces. Retrouvez mon univers sur mes boutiques Etsy :",
-                        "• Fournitures créatives <a href='https://www.etsy.com/shop/poppybis' target='_blank' rel='noopener'>cliquez ici</a>",
-                        "• Bijoux fantaisie <a href='https://www.etsy.com/shop/poppyintheskyfrance' target='_blank' rel='noopener'>cliquez ici</a>",
-                        "• Peintures sur porcelaine <a href='https://www.etsy.com/fr/shop/Poppyporcelaines' target='_blank' rel='noopener'>cliquez ici</a>",
-                        "<hr/>",
-                        "🎁 <strong>Offre Parrainage :</strong> Un atelier daté grâce à vous = une remise de 10% sur votre prochain atelier !"
-                    ],
+                    "title": "Actualités",
                     "has_news_section_component": true
+                },
+                {
+                    "title": "Mes boutiques en ligne",
+                    "description": [
+                        "En dehors des ateliers, je crée et vends mes propres pièces. Retrouvez mon univers sur mes boutiques Etsy :"
+                    ],
+                    "links": [
+                        {
+                            "label": "Fournitures créatives",
+                            "url": "https://www.etsy.com/shop/poppybis"
+                        },
+                        {
+                            "label": "Bijoux fantaisie",
+                            "url": "https://www.etsy.com/shop/poppyintheskyfrance"
+                        },
+                        {
+                            "label": "Peintures sur porcelaine",
+                            "url": "https://www.etsy.com/fr/shop/Poppyporcelaines"
+                        }
+                    ]
                 },
                 {
                     "title": "Ce que les participants en pensent :",
@@ -728,7 +720,8 @@
                     "title": "Contact & Réservation",
                     "description": [
                         "Une envie d'atelier à domicile ou pour un événement ?",
-                        "Calculez votre tarif en quelques clics ci-dessous et envoyez-moi directement votre demande de réservation.",
+                        "Calculez votre tarif en quelques clics ci-dessous, et validez pour m'envoyez directement votre demande de réservation.",
+                        "🎁 Offre Parrainage : Un atelier daté grâce à vous = une remise de 10% sur votre prochain atelier !",
                         "Pour toute demande spécifique (salons, animations sur-mesure, entreprise) ou si vous préférez échanger de vive voix, contactez-moi par e-mail à <a href='mailto:poppyinthesky@free.fr'>poppyinthesky@free.fr</a>, par <a href='https://wa.me/33660753438?text=Bonjour,%20je%20souhaite%20en%20savoir%20plus%20sur'>WhatsApp</a> ou au 06.60.75.34.38.",
                         "À très bientôt !",
                         "Valérie"

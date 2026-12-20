@@ -37,6 +37,7 @@ export interface InfoBlock {
     googleReviewsUrl?: string;
     has_news_section_component?: boolean;
     has_price_calculation?: boolean;
+    links?: { label: string; url: string; subtitle?: string }[];
 }
 
 export interface PromoConfig {
