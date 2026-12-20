@@ -46,7 +46,7 @@
       @if (info.description && info.description.length > 0) {
 
       <div
-        class="[&_p]:mb-6 [&_p:last-child]:mb-0 [&_a]:text-poppy [&_a]:font-medium [&_a]:no-underline hover:[&_a]:underline">
+        class="[&_p]:mb-6 [&_p:last-child]:mb-0 [&_a]:text-poppy [&_a]:font-medium [&_a]:no-underline [&_a:hover]:underline">
 
         @for (paragraph of info.description; track $index) {
         @if (isListItem(paragraph)) {
