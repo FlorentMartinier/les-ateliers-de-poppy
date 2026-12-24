@@ -47,9 +47,9 @@
                         }
                     ],
                     "description": [
-                        "<a href='https://poppyinthesky-lesateliers.fr/les-ateliers-enfants-chez-vous/peinture' target='_blank' rel='noopener'>Children</a> • <a href='https://poppyinthesky-lesateliers.fr/animations-adultes/peinture-aquarelle' target='_blank' rel='noopener'>Adults</a> • <a href='https://poppyinthesky-lesateliers.fr/les-ateliers-enfants-chez-vous/nature-et-decors-en-bois' target='_blank' rel='noopener'>Birthdays</a> • <a href='https://poppyinthesky-lesateliers.fr/animations-adultes/evenements-evjf' target='_blank' rel='noopener'>Hen Parties</a> • <a href='https://poppyinthesky-lesateliers.fr/collectivites-institutions' target='_blank' rel='noopener'>Corporate Events</a>",
+                        "<a href='/les-ateliers-enfants-chez-vous'>Children</a> • <a href='/animations-adultes'>Adults</a> • <a href='/les-ateliers-enfants-chez-vous'>Birthdays</a> • <a href='/animations-adultes/evenements-evjf'>Hen Parties</a> • <a href='/collectivites-institutions'>Corporate Events</a>",
                         "Valérie comes to your home with all the necessary materials to offer you a friendly and personalized artistic workshop.",
-                        "<a href='https://poppyinthesky-lesateliers.fr/contact' target='_blank' rel='noopener'>Estimate my rate</a>"
+                        "<a href='/contact'>Estimate my rate</a>"
                     ]
                 },
                 {
@@ -59,7 +59,7 @@
                         "<tr><strong>Participants:</strong> Minimum 5 for children, 4 for adults (maximum 10 people). Ages 5 and up.</tr>",
                         "<tr><strong>Availability:</strong> Monday to Sunday, all year round.</tr>",
                         "<tr><strong>Service area:</strong> Occitanie region.</tr>",
-                        "<tr><strong>Travel fees:</strong> Easily calculate your rate with our <a href='https://poppyinthesky-lesateliers.fr/contact' target='_blank' rel='noopener'>calculator</a>.</tr>",
+                        "<tr><strong>Travel fees:</strong> Easily calculate your rate with our <a href='/contact'>calculator</a>.</tr>",
                         "<tr><strong>Important:</strong> A guaranteed parking spot nearby is required to unload the equipment.</tr>"
                     ]
                 },

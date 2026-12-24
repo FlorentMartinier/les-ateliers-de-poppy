@@ -39,5 +39,17 @@
         "MORNING_HOURS": "8h00 — 12h00",
         "AFTERNOON_HOURS": "14h00 — 17h00",
         "EVENING_HOURS": "18h00 — 21h00"
+    },
+    "WORKSHOP_CATEGORY": {
+        "DEFAULT_TITLE": "Nos ateliers",
+        "CTA": "Découvrir l'atelier",
+        "CHILDREN": {
+            "TITLE": "Ateliers créatifs pour enfants",
+            "SUBTITLE": "Découvrez nos activités manuelles et artistiques à domicile pour les enfants dès 5 ans."
+        },
+        "ADULTS": {
+            "TITLE": "Animations créatives pour adultes",
+            "SUBTITLE": "Des moments de détente et de créativité pour vos soirées, EVJF ou événements entre amis."
+        }
     }
 }

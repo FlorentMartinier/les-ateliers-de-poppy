@@ -1,21 +1,19 @@
 import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { Component, inject, OnInit, PLATFORM_ID } from '@angular/core';
-import { Meta, Title } from '@angular/platform-browser';
 import { NavigationEnd, Router, RouterModule } from '@angular/router';
+import { TranslateService } from '@ngx-translate/core';
 import { filter } from 'rxjs';
 import { FooterComponent } from './components/footer/footer.component';
 import { HeaderComponent } from "./components/header/header.component";
-import { InformationComponent } from './components/information/information.component';
 import { SidebarComponent } from './components/sidebar/sidebar.component';
 import { MenuItem, PromoConfig, SiteConfig, SiteSection } from './models/site.models';
 import { SiteService } from './services/site.service';
-import { TranslateService } from '@ngx-translate/core';
 declare var goatcounter: any; // Permet à TypeScript de reconnaître l'objet global GoatCounter
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CommonModule, InformationComponent, SidebarComponent, FooterComponent, RouterModule, HeaderComponent],
+  imports: [CommonModule, SidebarComponent, FooterComponent, RouterModule, HeaderComponent],
   templateUrl: './app.component.html'
 })
 export class AppComponent implements OnInit {
@@ -26,15 +24,12 @@ export class AppComponent implements OnInit {
   isImageLoading = false;
   isPromoActive = false;
 
-  // Utilisation de inject() pour plus de modernité en v20
   private platformId = inject(PLATFORM_ID);
   private translate = inject(TranslateService);
 
   constructor(
     private siteService: SiteService,
     private router: Router,
-    private titleService: Title,
-    private metaService: Meta
   ) { }
 
   ngOnInit() {
@@ -45,12 +40,10 @@ export class AppComponent implements OnInit {
         this.config = data;
         this.buildMenuTree();
 
-        this.handleRouting();
         this.router.events.pipe(
           filter(event => event instanceof NavigationEnd)
         ).subscribe((event: NavigationEnd) => {
           this.isImageLoading = true;
-          this.handleRouting();
           if (this.activeSection) {
             this.isPromoActive = this.checkIfPromoActive(this.activeSection.promo);
           }
@@ -64,41 +57,7 @@ export class AppComponent implements OnInit {
     });
   }
 
-  handleRouting() {
-    // Sécurité pour le build : si la config n'est pas chargée, on s'arrête
-    if (!this.config || !this.config.sections) return;
 
-    const rawPath = this.router.url.replace(/^\//, '').split('?')[0];
-    const currentPath = decodeURIComponent(rawPath);
-
-    const matchedSection = this.config.sections.find(s => s.path === currentPath);
-
-    if (matchedSection) {
-      this.activeSection = matchedSection;
-      const pageTitle = matchedSection.menu_title[matchedSection.menu_title.length - 1];
-      this.titleService.setTitle(`${pageTitle} - Ateliers de Poppy`);
-      this.metaService.updateTag({ name: 'description', content: `Découvrez nos ateliers : ${pageTitle}` });
-    } else if (this.config.sections.length > 0) {
-      this.activeSection = this.config.sections[0];
-
-      // 💡 CRUCIAL : On n'autorise la redirection QUE dans le vrai navigateur
-      // Cela empêche le moteur de Prerender de casser son build à cause d'une redirection
-      if (isPlatformBrowser(this.platformId)) {
-        this.router.navigate([this.activeSection.path], { replaceUrl: true });
-      }
-    }
-  }
-
-  selectSection(index: number) {
-    const targetSection = this.config.sections[index];
-    this.isMenuOpen = false;
-    this.router.navigate([targetSection.path]);
-
-    // 💡 Sécurité : On protège le scrollTo pour le serveur Node.js
-    if (isPlatformBrowser(this.platformId)) {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }
-  }
 
   onImageLoad() {
     this.isImageLoading = false;
@@ -128,6 +87,17 @@ export class AppComponent implements OnInit {
 
   toggleMenu() {
     this.isMenuOpen = !this.isMenuOpen;
+  }
+
+  selectSection(index: number) {
+    const targetSection = this.config.sections[index];
+    this.isMenuOpen = false;
+    this.router.navigate([targetSection.path]);
+
+    // 💡 Sécurité : On protège le scrollTo pour le serveur Node.js
+    if (isPlatformBrowser(this.platformId)) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   }
 
   private checkIfPromoActive(promo: PromoConfig | undefined): boolean {

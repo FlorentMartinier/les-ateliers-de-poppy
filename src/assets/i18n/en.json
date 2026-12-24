@@ -39,5 +39,17 @@
         "MORNING_HOURS": "8:00 AM - 12:00 PM",
         "AFTERNOON_HOURS": "2:00 PM - 5:00 PM",
         "EVENING_HOURS": "6:00 PM - 9:00 PM"
+    },
+    "WORKSHOP_CATEGORY": {
+        "DEFAULT_TITLE": "Our workshops",
+        "CTA": "Discover the workshop",
+        "CHILDREN": {
+            "TITLE": "Creative workshops for children",
+            "SUBTITLE": "Discover our arts and crafts activities at home for children aged 5 and up."
+        },
+        "ADULTS": {
+            "TITLE": "Creative workshops for adults",
+            "SUBTITLE": "Relaxing and creative moments for your evenings, hen parties, or events with friends."
+        }
     }
 }

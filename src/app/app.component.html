@@ -8,16 +8,7 @@
   </app-sidebar>
 
   <main class="grow pt-24">
-    @if (activeSection) {
-    <div>
-      <div class="px-4 pb-12">
-        @for (info of activeSection.informations; track $index) {
-        <app-information [section]="activeSection" [info]="info" [shared]="config.shared"
-          [allSections]="config.sections"></app-information>
-        }
-      </div>
-    </div>
-    }
+    <router-outlet></router-outlet>
   </main>
 
   <app-footer [config]="config"></app-footer>

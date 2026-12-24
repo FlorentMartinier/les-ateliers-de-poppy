@@ -10,6 +10,12 @@
 
     <!-- Ateliers Enfants -->
     <url>
+        <loc>https://poppyinthesky-lesateliers.fr/les-ateliers-enfants-chez-vous</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
         <loc>https://poppyinthesky-lesateliers.fr/les-ateliers-enfants-chez-vous/peinture</loc>
         <lastmod>2026-12-05</lastmod>
         <changefreq>monthly</changefreq>
@@ -35,6 +41,12 @@
     </url>
 
     <!-- Animations Adultes -->
+    <url>
+        <loc>https://poppyinthesky-lesateliers.fr/animations-adultes</loc>
+        <lastmod>2026-12-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
     <url>
         <loc>https://poppyinthesky-lesateliers.fr/animations-adultes/peinture-aquarelle</loc>
         <lastmod>2026-12-05</lastmod>

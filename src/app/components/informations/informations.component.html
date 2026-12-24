@@ -1,0 +1,6 @@
+<div class="px-4 pb-12">
+  @for (info of activeSection.informations; track $index) {
+  <app-information [section]="activeSection" [info]="info" [shared]="config.shared" [allSections]="config.sections">
+  </app-information>
+  }
+</div>
