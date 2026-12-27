@@ -63,8 +63,15 @@ export class InformationsComponent {
     if (matchedSection) {
       this.activeSection = matchedSection;
       const pageTitle = matchedSection.menu_title[matchedSection.menu_title.length - 1];
-      this.titleService.setTitle(`${pageTitle} - Ateliers de Poppy`);
-      this.metaService.updateTag({ name: 'description', content: `Découvrez nos ateliers : ${pageTitle}` });
+
+      const seoTitle = matchedSection.seoTitle
+        || `${pageTitle} à domicile (Montpellier) | Ateliers de Poppy`;
+
+      const seoDescription = matchedSection.seoDescription
+        || `Découvrez ${pageTitle.toLowerCase()} à domicile à Montpellier et alentours avec Les ateliers de Poppy. Matériel fourni, animations pour enfants, adultes et événements.`;
+
+      this.titleService.setTitle(seoTitle);
+      this.metaService.updateTag({ name: 'description', content: seoDescription });
     } else if (this.config.sections.length > 0) {
       this.activeSection = this.config.sections[0];
 

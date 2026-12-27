@@ -27,7 +27,6 @@ export class InformationComponent implements OnInit, OnChanges {
   pricedWorkshops: WorkshopPriceItem[] = [];
 
   ngOnInit() {
-    this.updateSEO();
     this.injectCourseSchema();
     this.extractPricedWorkshops();
 
@@ -41,7 +40,6 @@ export class InformationComponent implements OnInit, OnChanges {
 
   ngOnChanges(changes: SimpleChanges) {
     if (changes['info'] || changes['section']) {
-      this.updateSEO();
       this.injectCourseSchema();
       this.extractPricedWorkshops();
       this.safeVideos = [];
@@ -89,17 +87,6 @@ export class InformationComponent implements OnInit, OnChanges {
   cleanListItem(text: string): string {
     if (!text) return '';
     return text.replace(/<tr>/g, '').replace(/<\/tr>/g, '').trim();
-  }
-
-  private updateSEO() {
-    const defaultTitle = `${this.section?.menu_title || 'Atelier'} - Poppy in the Sky`;
-    this.titleService.setTitle(this.section?.seoTitle || defaultTitle);
-
-    const defaultDesc = `Découvrez l'atelier créatif : ${this.info?.title} proposé par Poppy in the Sky.`;
-    this.metaService.updateTag({
-      name: 'description',
-      content: this.section?.seoDescription || defaultDesc
-    });
   }
 
   private injectCourseSchema() {

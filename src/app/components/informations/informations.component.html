@@ -1,6 +1,29 @@
+@if (activeSection) {
 <div class="px-4 pb-12">
+  <!-- En-tête de la page -->
+  <header class="mx-auto max-w-4xl pt-6 pb-8 text-center">
+    <!-- Fil d'Ariane / catégorie -->
+    @if ((activeSection.menu_title?.length ?? 0) > 1) {
+    <p class="mb-2 text-xs font-semibold uppercase tracking-widest text-poppy">
+      {{ activeSection.menu_title!.slice(0, -1).join(' • ') }}
+    </p>
+    }
+
+    <!-- Titre principal H1 -->
+    @if (activeSection.menu_title?.length) {
+    <h1 class="text-3xl md:text-4xl font-bold tracking-tight text-text-main leading-tight">
+      {{ activeSection.menu_title![activeSection.menu_title!.length - 1] }}
+    </h1>
+    }
+
+    <!-- Petit séparateur élégant -->
+    <div class="mx-auto mt-4 h-1 w-16 rounded-full bg-poppy/80"></div>
+  </header>
+
+  <!-- Blocs de contenu de la page -->
   @for (info of activeSection.informations; track $index) {
   <app-information [section]="activeSection" [info]="info" [shared]="config.shared" [allSections]="config.sections">
   </app-information>
   }
 </div>
+}

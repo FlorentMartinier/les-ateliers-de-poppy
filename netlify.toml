@@ -10,6 +10,13 @@
   to = "/admin/index.html"
   status = 200
 
+# Futures redirections 301 des anciennes URL (à remplir dès que Search Console remonte des 404 / Soft 404)
+# [[redirects]]
+#   from = "/ancienne-url-exemple"
+#   to = "/les-ateliers-enfants-chez-vous/peinture"
+#   status = 301
+#   force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.csr.html"
