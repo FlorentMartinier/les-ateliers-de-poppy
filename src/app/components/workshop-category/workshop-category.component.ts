@@ -1,8 +1,8 @@
-import { Component, OnInit, inject, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { Router, RouterModule, ActivatedRoute } from '@angular/router';
-import { SiteService } from '../../services/site.service'; // <-- Adapte le chemin si besoin
+import { Component, OnInit, inject, signal } from '@angular/core';
+import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { TranslateService } from '@ngx-translate/core';
+import { SiteService } from '../../services/site.service'; // <-- Adapte le chemin si besoin
 
 export interface WorkshopItem {
     menu_title: string[];

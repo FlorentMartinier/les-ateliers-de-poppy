@@ -14,8 +14,8 @@
               'md:w-1/2 md:border-r border-b md:border-b-0': newsList().length === 1,
               'w-full h-72 border-b': newsList().length >= 2
             }">
-            <img [src]="item.image" [alt]="item.title" loading="lazy"
-                class="max-h-full max-w-full rounded-lg object-contain transition-transform duration-300 hover:scale-105"
+            <img [src]="item.image" [alt]="item.title" (click)="openImage(item.image, item.title)" loading="lazy"
+                class="max-h-full max-w-full rounded-lg object-contain cursor-zoom-in transition-transform duration-300 hover:scale-105"
                 [ngClass]="{ 'max-h-[420px]': newsList().length === 1 }" />
         </div>
         }
@@ -40,5 +40,18 @@
         </div>
     </article>
     }
+</div>
+}
+
+@if (selectedImage(); as img) {
+<div class="fixed inset-0 z-[9999] flex items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
+    (click)="closeImage()">
+    <button type="button" (click)="closeImage()" aria-label="Fermer l'image"
+        class="absolute top-4 right-4 flex h-10 w-10 items-center justify-center rounded-full bg-white/15 text-white text-2xl leading-none transition hover:bg-white/30 cursor-pointer">
+        ×
+    </button>
+
+    <img [src]="img.url" [alt]="img.alt" (click)="$event.stopPropagation()"
+        class="max-h-[90vh] max-w-[95vw] rounded-lg object-contain shadow-2xl" />
 </div>
 }
