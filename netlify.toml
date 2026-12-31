@@ -10,13 +10,288 @@
   to = "/admin/index.html"
   status = 200
 
-# Futures redirections 301 des anciennes URL (à remplir dès que Search Console remonte des 404 / Soft 404)
-# [[redirects]]
-#   from = "/ancienne-url-exemple"
-#   to = "/les-ateliers-enfants-chez-vous/peinture"
-#   status = 301
-#   force = true
+# Pages transverses renommées
+[[redirects]]
+  from = "/ehpad-centres-de-loisirs-ecoles/*"
+  to = "/collectivites-institutions"
+  status = 301
+  force = true
 
+[[redirects]]
+  from = "/enterrement-vie-de-jeune-fille/*"
+  to = "/animations-adultes/evenements-evjf"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/présentation/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/sitemap/*"
+  to = "/sitemap.xml"
+  status = 301
+  force = true
+
+# 3. Anciennes pages ateliers / stages -> Accueil ou catégorie la plus proche
+[[redirects]]
+  from = "/ateliers-sur-fabrègues-vacances-scolaires/*"
+  to = "/les-ateliers-enfants-chez-vous"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-stages-sur-2-jours/*"
+  to = "/les-ateliers-enfants-chez-vous"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/cours-particulier/*"
+  to = "/animations-adultes"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animation-chantée/*"
+  to = "/animations-adultes"
+  status = 301
+  force = true
+
+# 4. Anciennes sous-pages Enfants (regroupées par thème si tu veux, ou vers la catégorie)
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/carnet-secret-activité-3-5-ans/*"
+  to = "/les-ateliers-enfants-chez-vous/carnets-creatifs-et-secrets"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/carnet-secret/*"
+  to = "/les-ateliers-enfants-chez-vous/carnets-creatifs-et-secrets"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/carnet-de-voyage-ou-photos-art-journal/*"
+  to = "/les-ateliers-enfants-chez-vous/carnets-creatifs-et-secrets"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/peinture-moderne/*"
+  to = "/les-ateliers-enfants-chez-vous/peinture"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/pot-de-fleur-peint/*"
+  to = "/les-ateliers-enfants-chez-vous/peinture"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/mug-peint/*"
+  to = "/les-ateliers-enfants-chez-vous/peinture"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/grand-cœur-bois/*"
+  to = "/les-ateliers-enfants-chez-vous/nature-et-decors-en-bois"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/cadre-végétal/*"
+  to = "/les-ateliers-enfants-chez-vous/nature-et-decors-en-bois"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/bar-à-charms/*"
+  to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/bijou-de-sac-porte-clés/*"
+  to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/le-porte-clé-bijou-de-sac/*"
+  to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/porte-clé-initiale-en-résine/*"
+  to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/bijoux-bracelet-boucles/*"
+  to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/cuisine/*"
+  to = "/les-ateliers-enfants-chez-vous"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/poterie/*"
+  to = "/les-ateliers-enfants-chez-vous"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/scrapbooking-tableau/*"
+  to = "/les-ateliers-enfants-chez-vous"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/customisation-d-un-blouson/*"
+  to = "/les-ateliers-enfants-chez-vous"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/activité-spéciale-pour-grand-groupes/*"
+  to = "/les-ateliers-enfants-chez-vous"
+  status = 301
+  force = true
+
+# 5. Anciennes sous-pages Adultes
+[[redirects]]
+  from = "/animations-adultes/bijoux-fantaisie/*"
+  to = "/animations-adultes/bijoux-fantaisie-resine-uv"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/résine-uv/*"
+  to = "/animations-adultes/bijoux-fantaisie-resine-uv"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/bar-à-charms/*"
+  to = "/animations-adultes/bijoux-fantaisie-resine-uv"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/initiation-aquarelle/*"
+  to = "/animations-adultes/peinture-aquarelle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/peinture-sur-tuile/*"
+  to = "/animations-adultes/peinture-aquarelle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/peinture-en-relief/*"
+  to = "/animations-adultes/peinture-aquarelle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/peinture-sur-toile-sardines/*"
+  to = "/animations-adultes/peinture-aquarelle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/peinture-sur-porcelaine/*"
+  to = "/animations-adultes/peinture-aquarelle"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/art-journal/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/bouteille-décorée/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/attrape-soleil-suncatcher/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/coquille-st-jacques-vide-poche/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/tote-bag-décoré/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/pot-de-fleur-peint/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/jujuhat/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/cœur-sacré-en-argile-auto-durcissante/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/poterie/*"
+  to = "/animations-adultes"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/customisation-blouson-jean/*"
+  to = "/animations-adultes"
+  status = 301
+  force = true
+
+# 6. Ancienne page de login (inutile en SEO)
+[[redirects]]
+  from = "/login"
+  to = "/"
+  status = 301
+  force = true
+
+# 7. Fallback SPA Angular (toujours en dernier)
 [[redirects]]
   from = "/*"
   to = "/index.csr.html"
