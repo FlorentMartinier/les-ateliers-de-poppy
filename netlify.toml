@@ -5,12 +5,13 @@
 [build.environment]
   NETLIFY_SKIP_ANGULAR_RUNTIME = "true"
 
+# 1. Admin (reste tel quel)
 [[redirects]]
   from = "/admin/*"
   to = "/admin/index.html"
   status = 200
 
-# Pages transverses renommées
+# 2. Pages transverses renommées
 [[redirects]]
   from = "/ehpad-centres-de-loisirs-ecoles/*"
   to = "/collectivites-institutions"
@@ -30,6 +31,12 @@
   force = true
 
 [[redirects]]
+  from = "/pr%C3%A9sentation/*"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/about/*"
   to = "/"
   status = 301
@@ -41,9 +48,15 @@
   status = 301
   force = true
 
-# 3. Anciennes pages ateliers / stages -> Accueil ou catégorie la plus proche
+# 3. Anciennes pages ateliers / stages -> Catégorie la plus proche
 [[redirects]]
   from = "/ateliers-sur-fabrègues-vacances-scolaires/*"
+  to = "/les-ateliers-enfants-chez-vous"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ateliers-sur-fabr%C3%A8gues-vacances-scolaires/*"
   to = "/les-ateliers-enfants-chez-vous"
   status = 301
   force = true
@@ -66,9 +79,21 @@
   status = 301
   force = true
 
-# 4. Anciennes sous-pages Enfants (regroupées par thème si tu veux, ou vers la catégorie)
+[[redirects]]
+  from = "/animation-chant%C3%A9e/*"
+  to = "/animations-adultes"
+  status = 301
+  force = true
+
+# 4. Anciennes sous-pages Enfants
 [[redirects]]
   from = "/les-ateliers-enfants-chez-vous/carnet-secret-activité-3-5-ans/*"
+  to = "/les-ateliers-enfants-chez-vous/carnets-creatifs-et-secrets"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/carnet-secret-activit%C3%A9-3-5-ans/*"
   to = "/les-ateliers-enfants-chez-vous/carnets-creatifs-et-secrets"
   status = 301
   force = true
@@ -110,7 +135,19 @@
   force = true
 
 [[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/grand-c%C5%93ur-bois/*"
+  to = "/les-ateliers-enfants-chez-vous/nature-et-decors-en-bois"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/les-ateliers-enfants-chez-vous/cadre-végétal/*"
+  to = "/les-ateliers-enfants-chez-vous/nature-et-decors-en-bois"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/cadre-v%C3%A9g%C3%A9tal/*"
   to = "/les-ateliers-enfants-chez-vous/nature-et-decors-en-bois"
   status = 301
   force = true
@@ -122,7 +159,19 @@
   force = true
 
 [[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/bar-%C3%A0-charms/*"
+  to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/les-ateliers-enfants-chez-vous/bijou-de-sac-porte-clés/*"
+  to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/bijou-de-sac-porte-cl%C3%A9s/*"
   to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
   status = 301
   force = true
@@ -134,7 +183,19 @@
   force = true
 
 [[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/le-porte-cl%C3%A9-bijou-de-sac/*"
+  to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/les-ateliers-enfants-chez-vous/porte-clé-initiale-en-résine/*"
+  to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/porte-cl%C3%A9-initiale-en-r%C3%A9sine/*"
   to = "/les-ateliers-enfants-chez-vous/bijoux-et-accessoires"
   status = 301
   force = true
@@ -175,6 +236,12 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/les-ateliers-enfants-chez-vous/activit%C3%A9-sp%C3%A9ciale-pour-grand-groupes/*"
+  to = "/les-ateliers-enfants-chez-vous"
+  status = 301
+  force = true
+
 # 5. Anciennes sous-pages Adultes
 [[redirects]]
   from = "/animations-adultes/bijoux-fantaisie/*"
@@ -189,7 +256,19 @@
   force = true
 
 [[redirects]]
+  from = "/animations-adultes/r%C3%A9sine-uv/*"
+  to = "/animations-adultes/bijoux-fantaisie-resine-uv"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/animations-adultes/bar-à-charms/*"
+  to = "/animations-adultes/bijoux-fantaisie-resine-uv"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/bar-%C3%A0-charms/*"
   to = "/animations-adultes/bijoux-fantaisie-resine-uv"
   status = 301
   force = true
@@ -237,6 +316,12 @@
   force = true
 
 [[redirects]]
+  from = "/animations-adultes/bouteille-d%C3%A9cor%C3%A9e/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/animations-adultes/attrape-soleil-suncatcher/*"
   to = "/animations-adultes/art-journal-objets-deco"
   status = 301
@@ -250,6 +335,12 @@
 
 [[redirects]]
   from = "/animations-adultes/tote-bag-décoré/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/animations-adultes/tote-bag-d%C3%A9cor%C3%A9/*"
   to = "/animations-adultes/art-journal-objets-deco"
   status = 301
   force = true
@@ -273,6 +364,12 @@
   force = true
 
 [[redirects]]
+  from = "/animations-adultes/c%C5%93ur-sacr%C3%A9-en-argile-auto-durcissante/*"
+  to = "/animations-adultes/art-journal-objets-deco"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/animations-adultes/poterie/*"
   to = "/animations-adultes"
   status = 301
@@ -284,7 +381,7 @@
   status = 301
   force = true
 
-# 6. Ancienne page de login (inutile en SEO)
+# 6. Ancienne page de login
 [[redirects]]
   from = "/login"
   to = "/"
