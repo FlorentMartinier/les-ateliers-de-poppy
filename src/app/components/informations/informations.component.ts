@@ -33,6 +33,7 @@ export class InformationsComponent {
     //const browserLang = this.translate.getBrowserLang();
     //this.translate.use(browserLang && browserLang.match(/fr|en/) ? browserLang : 'fr');
     this.translate.use('fr');
+    this.translate.setFallbackLang('fr');
     this.siteService.getSiteConfig().subscribe({
       next: (data) => {
         this.config = data;
