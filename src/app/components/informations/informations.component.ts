@@ -30,8 +30,9 @@ export class InformationsComponent {
   ) { }
 
   ngOnInit() {
-    const browserLang = this.translate.getBrowserLang();
-    this.translate.use(browserLang && browserLang.match(/fr|en/) ? browserLang : 'fr');
+    //const browserLang = this.translate.getBrowserLang();
+    //this.translate.use(browserLang && browserLang.match(/fr|en/) ? browserLang : 'fr');
+    this.translate.use('fr');
     this.siteService.getSiteConfig().subscribe({
       next: (data) => {
         this.config = data;

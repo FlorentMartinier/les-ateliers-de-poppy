@@ -32,7 +32,8 @@ export class SiteService {
                 console.error("Erreur lors de la lecture locale du JSON au build :", error);
             }
         } else if (isPlatformBrowser(this.platformId)) {
-            const browserLang = navigator.language || (navigator as any).userLanguage || 'fr';
+            // const browserLang = navigator.language || (navigator as any).userLanguage || 'fr';
+            const browserLang = 'fr';
             const isEnglish = browserLang.toLowerCase().startsWith('en');
             url = isEnglish ? `./assets/content-en.json` : `./assets/content.json`;
         }
